@@ -1,0 +1,1 @@
+SELECT * FROM motorparts_db.items;
